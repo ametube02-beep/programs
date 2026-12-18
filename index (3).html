@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برامجي — أ/ أحمد ياسر فرحات</title>
+<meta name="description" content="كل البرامج والتطبيقات اللي عملها أ/ أحمد ياسر فرحات، شغّالة على الإنترنت بروابطها المباشرة.">
+<meta property="og:title" content="برامجي — أ/ أحمد ياسر فرحات">
+<meta property="og:description" content="كل البرامج والتطبيقات اللي عملها أ/ أحمد ياسر فرحات، شغّالة على الإنترنت بروابطها المباشرة.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A1F4D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A1F4D'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23FFC23C' stroke-width='2.5'/%3E%3Ctext x='32' y='45' font-family='serif' font-size='34' font-weight='700' fill='%23FFC23C' text-anchor='middle'%3E%D8%A3%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#081A40;--navy-2:#0A1F4D;--royal:#1447C7;--blue:#2168F5;
+  --gold:#FFC23C;--gold-2:#FFA400;--cream:#FFF7E8;--ink:#101B33;--muted:#5C6A88;
+  --line:#E5E9F4;
+  --shadow-sm:0 4px 14px rgba(8,26,64,.07);
+  --shadow:0 18px 44px rgba(8,26,64,.12);
+  --shadow-lg:0 30px 70px rgba(8,26,64,.20);
+  --r:22px;--max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:'Reem Kufi',sans-serif;line-height:1.35;font-weight:700}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:16px;min-height:76px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-mark{width:46px;height:46px;flex:0 0 46px}
+.brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.brand-name{font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:1.02rem;color:var(--navy)}
+.brand-sub{font-size:.72rem;color:var(--muted);font-weight:500}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:9px 14px;border-radius:12px;font-weight:600;font-size:.94rem;color:#33415e;transition:.18s}
+.nav a:hover{background:#EEF2FC;color:var(--royal)}
+.nav .nav-cta{background:var(--navy);color:#fff;padding:11px 20px;border-radius:14px;box-shadow:0 10px 22px rgba(8,26,64,.22)}
+.nav .nav-cta:hover{background:var(--royal);color:#fff}
+.burger{display:none}
+
+.hero{
+  position:relative;color:#fff;overflow:hidden;padding:70px 0 78px;
+  background:
+    radial-gradient(900px 500px at 88% -10%, rgba(33,104,245,.55), transparent 60%),
+    radial-gradient(700px 420px at 6% 110%, rgba(255,194,60,.22), transparent 62%),
+    linear-gradient(160deg,var(--navy) 0%, #0C2A66 48%, #123C8F 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;opacity:.15;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23FFC23C' stroke-width='1.1'%3E%3Cpath d='M60 6 114 60 60 114 6 60Z'/%3E%3Cpath d='M60 26 94 60 60 94 26 60Z'/%3E%3Ccircle cx='60' cy='60' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:120px 120px;
+}
+.hero-in{position:relative;max-width:44em}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;background:rgba(255,194,60,.14);
+  border:1px solid rgba(255,194,60,.45);color:var(--gold);
+  padding:7px 16px;border-radius:999px;font-size:.86rem;font-weight:700;margin-bottom:20px;
+}
+.hero h1{font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.34;margin-bottom:16px}
+.hero h1 .hl{color:var(--gold)}
+.hero p{color:#D7E2FA;font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em}
+.hero-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-stats .st{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:10px 18px;font-size:.88rem;font-weight:700;color:#E8EFFF;
+  display:flex;align-items:center;gap:9px;
+}
+.hero-stats .st b{color:var(--gold);font-family:'Reem Kufi',sans-serif}
+
+section{padding:76px 0}
+.sec-head{max-width:46em;margin-bottom:40px}
+.sec-tag{display:inline-block;color:var(--royal);font-weight:800;font-size:.84rem;letter-spacing:.05em;margin-bottom:12px;background:rgba(20,71,199,.08);padding:6px 14px;border-radius:999px}
+.sec-head h2{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);margin-bottom:12px}
+.sec-head p{color:var(--muted);font-size:1.02rem}
+
+.progs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.prog{
+  background:#fff;border:1px solid var(--line);border-radius:26px;
+  padding:0;overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow-sm);transition:.24s;position:relative;
+}
+.prog:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#CFDCFA}
+.prog-top{padding:26px 24px 22px;color:#fff;position:relative;overflow:hidden;min-height:132px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.prog-top::after{
+  content:"";position:absolute;inset:0;opacity:.2;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Cpath d='M45 5 85 45 45 85 5 45Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:90px 90px;
+}
+.p1 .prog-top{background:linear-gradient(150deg,#0A1F4D,#1447C7)}
+.p2 .prog-top{background:linear-gradient(150deg,#0E5C4A,#12876B)}
+.p3 .prog-top{background:linear-gradient(150deg,#7A2E00,#C05600)}
+.prog-top .k{font-size:.76rem;font-weight:800;letter-spacing:.04em;opacity:.85;position:relative}
+.prog-top h3{font-size:1.12rem;position:relative;line-height:1.5}
+.prog-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:16px;flex:1}
+.prog-body p{color:var(--muted);font-size:.94rem;flex:1}
+.badge{
+  align-self:flex-start;font-size:.74rem;font-weight:800;padding:5px 12px;border-radius:999px;
+  background:rgba(29,168,81,.12);color:#127A3A;border:1px solid rgba(29,168,81,.28);
+}
+.badge.trial{background:rgba(255,164,0,.14);color:#8A5A00;border-color:rgba(255,164,0,.35)}
+.prog-link{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--navy);color:#fff;padding:13px 20px;border-radius:14px;
+  font-weight:800;font-size:.94rem;transition:.2s;box-shadow:0 12px 26px rgba(8,26,64,.18);
+}
+.prog-link:hover{background:var(--royal)}
+.prog-link svg{width:17px;height:17px}
+
+.note{
+  margin-top:34px;background:#fff;border:1px solid #DCE5F8;border-right:5px solid var(--gold);
+  border-radius:0 18px 18px 0;padding:22px 26px;box-shadow:var(--shadow-sm);
+}
+.note b{color:var(--navy);font-family:'Reem Kufi',sans-serif;display:block;margin-bottom:6px}
+.note p{color:var(--muted);font-size:.94rem}
+
+.cta-band{background:var(--navy-2);color:#fff;position:relative;overflow:hidden}
+.cta-band::before{
+  content:"";position:absolute;inset:0;opacity:.1;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23FFC23C' stroke-width='1.1'%3E%3Cpath d='M60 6 114 60 60 114 6 60Z'/%3E%3Cpath d='M60 26 94 60 60 94 26 60Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+.cta-in{position:relative;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.cta-in h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:8px}
+.cta-in p{color:#B9C8E8;font-size:1rem;max-width:36em}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:16px;font-weight:800;font-size:.98rem;transition:.2s;border:2px solid transparent}
+.btn svg{width:20px;height:20px}
+.btn-gold{background:linear-gradient(180deg,#FFD05E,var(--gold-2));color:#3A2500;box-shadow:0 14px 30px rgba(255,164,0,.3)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.34);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+footer{background:var(--navy);color:#B9C8E8;padding:46px 0 30px}
+.foot-in{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+.foot-brand{display:flex;gap:14px;align-items:center;max-width:30em}
+.foot-brand .brand-name{color:#fff}
+.foot-brand .brand-sub{color:#8FA3CC}
+.foot-brand p{font-size:.86rem;color:#8FA3CC;margin-top:8px;line-height:1.8}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.9rem}
+.foot-links a{color:#C6D3EF;font-weight:600}
+.foot-links a:hover{color:var(--gold)}
+.credit{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;font-size:.82rem;color:#8FA3CC}
+.credit b{color:var(--gold);font-weight:700}
+.credit .nums{direction:ltr;font-weight:700;color:#C6D3EF;letter-spacing:.03em}
+
+@media (max-width:1000px){
+  .progs{grid-template-columns:1fr 1fr}
+  .cta-in{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:760px){
+  .nav{display:none}
+  .burger{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#EEF2FC;color:var(--navy);border:1px solid var(--line)}
+  .hero{padding:46px 0 58px}
+  section{padding:52px 0}
+  .progs{grid-template-columns:1fr;gap:16px}
+  .prog-top{min-height:110px;padding:22px 20px 18px}
+  .prog-body{padding:20px}
+  .note{padding:18px 20px}
+  .foot-in{flex-direction:column}
+  .credit{flex-direction:column;gap:8px}
+  .brand-sub{display:none}
+  .cta-actions .btn{width:100%}
+}
+@media (max-width:420px){.wrap{padding:0 16px}.hero h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="https://ametube02-beep.github.io/ahmed-yasser/" aria-label="أ/ أحمد ياسر فرحات">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1F4D"/><stop offset="1" stop-color="#1447C7"/></linearGradient></defs>
+        <rect width="64" height="64" rx="17" fill="url(#bm)"/>
+        <circle cx="32" cy="32" r="23" fill="none" stroke="#FFC23C" stroke-width="2.2"/>
+        <text x="32" y="45" font-family="'Aref Ruqaa',serif" font-size="33" font-weight="700" fill="#FFC23C" text-anchor="middle">أ</text>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">أ/ أحمد ياسر فرحات</span>
+        <span class="brand-sub">برامجي وتطبيقاتي</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a href="https://ametube02-beep.github.io/ahmed-yasser/">الموقع الشخصي</a>
+      <a href="#programs">البرامج</a>
+      <a href="#note">ملاحظات الدخول</a>
+      <a href="https://ametube02-beep.github.io/ahmed-yasser/#contact">تواصل معايا</a>
+      <a class="nav-cta" href="https://www.youtube.com/@baytalnahw" target="_blank" rel="noopener">قناة بيت النحو</a>
+    </nav>
+    <a class="burger" href="https://ametube02-beep.github.io/ahmed-yasser/" aria-label="الموقع الشخصي">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <span class="eyebrow">◆ كل البرامج في مكان واحد</span>
+      <h1>برامجي <span class="hl">وتطبيقاتي</span></h1>
+      <p>البرامج والتطبيقات اللي عملتها وشغّالة على الإنترنت دلوقتي — كل واحد ليه وظيفة محددة، وكلهم مجانيين الاستخدام. اضغط على اسم البرنامج وهيفتح عندك في المتصفح على طول.</p>
+      <div class="hero-stats">
+        <span class="st"><b>٣</b> برامج شغّالة</span>
+        <span class="st"><b>مجاني</b> بدون اشتراك</span>
+        <span class="st"><b>من الموبايل</b> أو الكمبيوتر</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">البرامج</span>
+        <h2>اضغط على البرنامج وهيفتح فوراً</h2>
+        <p>كل رابط هنا مفتوح ومتأكَّد منه. لو رابط مش شغّال، كلّمني على واتساب وأنا أظبطه.</p>
+      </div>
+
+      <div class="progs">
+        <article class="prog p1">
+          <div class="prog-top">
+            <span class="k">مسابقة ريحانة المدينة</span>
+            <h3>مختبري مؤسسة ريحانة المدينة</h3>
+          </div>
+          <div class="prog-body">
+            <span class="badge">شغّال</span>
+            <p>تسجيل بيانات المختبرين ومتابعتهم في المسابقة. الدخول بدعوة من المدير — بتنسخ الرسالة اللي وصلتك على واتساب والصقها في البرنامج.</p>
+            <a class="prog-link" href="https://ametube02-beep.github.io/rehana-testers/" target="_blank" rel="noopener">
+              افتح البرنامج
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prog p2">
+          <div class="prog-top">
+            <span class="k">لجنة الاختبارات — الجيزة</span>
+            <h3>التحركات الأسبوعية للجنة</h3>
+          </div>
+          <div class="prog-body">
+            <span class="badge">شغّال</span>
+            <p>تسجيل تحركات اللجنة لمناطق العياط والبدرشين، إضافة الدور والمختبرين، واستيراد من إكسل وتصدير الكشف جاهز للطباعة.</p>
+            <a class="prog-link" href="https://ametube02-beep.github.io/weekly-movements/" target="_blank" rel="noopener">
+              افتح البرنامج
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="prog p3">
+          <div class="prog-top">
+            <span class="k">تعليم النحو</span>
+            <h3>منصة بيت النحو التعليمية</h3>
+          </div>
+          <div class="prog-body">
+            <span class="badge trial">نسخة تجريبية</span>
+            <p>دروس النحو للصف الثالث مرتّبة، واختبار بعد كل درس، ومتابعة لتقدّم الطالب خطوة بخطوة — بدون تسجيل وبدون رسوم.</p>
+            <a class="prog-link" href="https://ametube02-beep.github.io/edu-platform/" target="_blank" rel="noopener">
+              افتح المنصة
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="note" id="note">
+        <b>ملاحظة عن الدخول</b>
+        <p>التطبيقات الخاصة بالعمل (المختبرين والتحركات) ليها حسابات دخول خاصة بيها، وبيتمنحها المسؤول عن كل تطبيق. مفيش هنا أي بيانات دخول، ومفيش أي بيانات عملاء أو مختبرين معروضة على الصفحة دي.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-in">
+      <div>
+        <h2>عايز برنامج لشغلك؟</h2>
+        <p>بعمل برامج لإدارة العمل اليومي: تسجيل، متابعة، تصدير كشوف وطباعة — حسب طبيعة الشغل. كلّمنا على واتساب وقولنا محتاج إيه.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-gold" href="https://wa.me/201030407763?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.6-4.9c-.4-.7-.9-1.6-.9-2.4 0-.9.5-1.4.7-1.6.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.3.4c-.2.2-.3.3-.1.6.4.7 1 1.4 1.6 1.9.6.4 1.1.7 1.4.8.2.1.4.1.6-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg>
+          كلّمنا على واتساب
+        </a>
+        <a class="btn btn-ghost" href="https://ametube02-beep.github.io/ahmed-yasser/">الموقع الشخصي</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="17" fill="#123C8F"/>
+          <circle cx="32" cy="32" r="23" fill="none" stroke="#FFC23C" stroke-width="2.2"/>
+          <text x="32" y="45" font-family="'Aref Ruqaa',serif" font-size="33" font-weight="700" fill="#FFC23C" text-anchor="middle">أ</text>
+        </svg>
+        <div>
+          <div class="brand-name">أ/ أحمد ياسر فرحات</div>
+          <div class="brand-sub">مدرس اللغة العربية · برامجي وتطبيقاتي</div>
+          <p>مدرس لغة عربية للمرحلتين الابتدائية والإعدادية، وبعمل برامج لإدارة العمل اليومي.</p>
+        </div>
+      </div>
+      <nav class="foot-links" aria-label="روابط">
+        <a href="https://ametube02-beep.github.io/ahmed-yasser/">الموقع الشخصي</a>
+        <a href="#programs">البرامج</a>
+        <a href="https://www.youtube.com/@baytalnahw" target="_blank" rel="noopener">يوتيوب</a>
+        <a href="https://www.facebook.com/Elostaz.ahmedyaser" target="_blank" rel="noopener">فيسبوك</a>
+      </nav>
+    </div>
+    <div class="credit">
+      <span><b>تطوير أ/ احمد ياسر فرحات</b> · <span class="nums">01100282103 · 01030407763</span></span>
+      <span>© 2026 جميع الحقوق محفوظة</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
